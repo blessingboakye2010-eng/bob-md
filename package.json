@@ -1,0 +1,9 @@
+{
+  "name": "bob-md",
+  "version": "1.0.0",
+  "description": "BOB MD WhatsApp bot",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  }
+}
