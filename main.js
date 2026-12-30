@@ -31,6 +31,7 @@ async function sendReply(to, message) {
 }
 
 async function handleWebhook(data) {
+  console.log("WEBHOOK:", JSON.stringify(data, null, 2));
   const entries = data.entry || [];
 
   for (const entry of entries) {
